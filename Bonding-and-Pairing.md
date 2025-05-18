@@ -93,4 +93,4 @@ LinkKey | SMP running on LE transport | SMP running on BR/EDR
 0       | LinkKey not derived from LTK | RFU
 1       | LinkKey may be derived from LTK | RFU
 
-This event must be answered with rsi_ble_smp_pair_response within SMP Timeout.
+This event must be answered with [rsi_ble_smp_pair_response](https://docs.silabs.com/wiseconnect/latest/wiseconnect-api-reference-guide-ble/rsi-ble-apis-h#rsi-ble-smp-pair-response) within SMP Timeout.
